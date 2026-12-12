@@ -1,0 +1,7 @@
+build/
+*.pyd
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+Everything-SDK.zip
